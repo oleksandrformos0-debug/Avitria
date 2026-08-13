@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Авитрия — офіційний портал</title>
+<style>
+:root{--green:#1f6b3a;--dark:#10261a;--cream:#f5f2e9;--gold:#d7b35a;--white:#fff}
+*{box-sizing:border-box;scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:#17251b}
+nav{position:sticky;top:0;z-index:10;background:rgba(16,38,26,.97);padding:14px 5%;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+nav strong{color:white;font-size:20px;margin-right:auto}
+nav a{color:white;text-decoration:none;font-weight:700;font-size:14px}
+nav a:hover{color:var(--gold)}
+.hero{min-height:72vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:70px 20px;background:linear-gradient(135deg,#173f27,#2d7b45)}
+.hero h1{font-size:clamp(52px,10vw,110px);margin:0;color:white;letter-spacing:4px}
+.hero p{font-size:22px;color:#e9f1e9;margin:15px 0 28px}
+.btn{display:inline-block;padding:14px 24px;border-radius:30px;background:var(--gold);color:#17251b;text-decoration:none;font-weight:800}
+section{max-width:1150px;margin:auto;padding:70px 22px}
+h2{font-size:40px;margin:0 0 30px;color:var(--green)}
+.lead{font-size:18px;line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.card{background:white;padding:22px;border-radius:18px;box-shadow:0 8px 25px #00000012}
+.card b{display:block;font-size:25px;color:var(--green);margin-top:7px}
+.stat{font-size:13px;color:#647067}
+.map{width:100%;border-radius:20px;display:block;box-shadow:0 10px 35px #0002}
+.category{margin:40px 0 15px;color:var(--dark);font-size:25px}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:10px}
+.item{background:white;border-left:5px solid var(--green);padding:14px 16px;border-radius:8px}
+footer{background:var(--dark);color:#dce8df;text-align:center;padding:35px 20px}
+.small{opacity:.75;font-size:13px}
+@media(max-width:600px){nav{gap:10px}nav strong{width:100%}nav a{font-size:12px}.hero{min-height:62vh}section{padding:48px 16px}h2{font-size:32px}}
+
+.map-wrap{position:relative;width:100%;overflow:hidden;border-radius:20px;box-shadow:0 10px 35px #0002}
+.map-wrap .map{width:100%;display:block;border-radius:0;box-shadow:none}
+.map-cover{position:absolute;display:block;pointer-events:none}
+.map-cover.sea{background:rgb(155,189,237)}
+.map-cover.land{background:rgb(243,230,211)}
+.c1{left:16.8%;top:13.0%;width:8.2%;height:2.9%}
+.c2{left:71.8%;top:15.3%;width:12.2%;height:3.2%}
+.c3{left:77.5%;top:36.9%;width:13.0%;height:4.5%}
+.c4{left:54.0%;top:40.3%;width:10.5%;height:4.0%}
+.c5{left:67.3%;top:61.0%;width:9.0%;height:3.3%}
+.c6{left:6.0%;top:77.0%;width:9.0%;height:3.2%}
+.c7{left:36.5%;top:79.4%;width:17.0%;height:3.5%}
+
+.hero-content{width:min(1100px,100%);display:flex;align-items:center;justify-content:space-between;gap:45px}
+.hero-text{text-align:left}
+.national-symbols{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:center}
+.flag-img{width:min(420px,42vw);border-radius:10px;box-shadow:0 10px 30px #0005}
+.coat-img{width:150px;height:150px;object-fit:cover;border-radius:14px;box-shadow:0 10px 30px #0005}
+@media(max-width:800px){.hero-content{flex-direction:column;text-align:center}.hero-text{text-align:center}.flag-img{width:min(500px,90vw)}.coat-img{width:125px;height:125px}}
+</style>
+</head>
+<body>
+<nav>
+<strong>АВИТРИЯ</strong>
+<a href="#home">Главная</a><a href="#country">Страна</a><a href="#economy">Экономика</a>
+<a href="#army">Армия</a><a href="#map">Карта</a>
+</nav>
+
+<header id="home" class="hero">
+<div class="hero-content">
+<div class="hero-text">
+<h1>АВИТРИЯ</h1>
+<p>Сильная. Демократическая. Независимая.</p>
+<a class="btn" href="#country">Узнать больше</a>
+</div>
+<div class="national-symbols">
+<img class="flag-img" src="flag.jpg" alt="Флаг Авитрии">
+<img class="coat-img" src="coat_of_arms.jpg" alt="Герб Авитрии">
+</div>
+</div>
+</header>
+
+<section id="country">
+<h2>О стране</h2>
+<p class="lead">Авитрия — крупное демократическое государство с населением 60 миллионов человек, развитой промышленностью, сильной экономикой и одной из самых мощных армий в мире.</p>
+<div class="grid">
+<div class="card"><span class="stat">Столица</span><b>Екенбург</b></div>
+<div class="card"><span class="stat">Население</span><b>60 млн</b></div>
+<div class="card"><span class="stat">Площадь</span><b>412 000 км²</b></div>
+<div class="card"><span class="stat">Государственный режим</span><b>Демократія</b></div>
+<div class="card"><span class="stat">Язык</span><b>Новаторський</b></div>
+<div class="card"><span class="stat">Валюта</span><b>Франкор (FRC)</b></div>
+</div>
+</section>
+
+<section id="economy">
+<h2>Экономика</h2>
+<div class="grid">
+<div class="card"><span class="stat">ВВП</span><b>$599,9 млрд</b></div>
+<div class="card"><span class="stat">ВВП на душу населения</span><b>$50 000</b></div>
+<div class="card"><span class="stat">Военный бюджет</span><b>$42 млрд</b></div>
+</div>
+<h3 class="category">🏭 Основной экспорт</h3>
+<div class="list">
+<div class="item">Техника</div><div class="item">Транспорт</div><div class="item">Металл</div>
+<div class="item">Энергетика</div><div class="item">Промышленное оборудование</div><div class="item">Электроэнергия</div>
+</div>
+<h3 class="category">⚡ Энергетика</h3>
+<div class="grid">
+<div class="card"><span class="stat">АЕС</span><b>50%</b></div>
+<div class="card"><span class="stat">Возобновляемая энергетика</span><b>35%</b></div>
+<div class="card"><span class="stat">Другие источники</span><b>15%</b></div>
+</div>
+</section>
+
+<section id="army">
+<h2>Вооружённые силы</h2>
+<div class="grid">
+<div class="card"><span class="stat">Место в мире</span><b>3-тесть</b></div>
+<div class="card"><span class="stat">Действующие военные</span><b>550 000</b></div>
+<div class="card"><span class="stat">Резерв</span><b>1 200 000</b></div>
+<div class="card"><span class="stat">Военный бюджет</span><b>$42 млрд</b></div>
+</div>
+
+<h3 class="category">🪖 Сухопутные войска</h3>
+<div class="list">
+<div class="item">Танки — 4 000</div><div class="item">Бронемашины — 18 000</div>
+<div class="item">Артиллерия — 4 500</div><div class="item">РСЗО — 900</div>
+<div class="item">Зенитные комплексы — 1 200</div><div class="item">Военные грузовики — 25 000</div>
+</div>
+
+<h3 class="category">✈️ Военно-воздушные силы</h3>
+<div class="list">
+<div class="item">Истребители — 550</div><div class="item">Ударные самолёты — 120</div>
+<div class="item">Транспортные самолёты — 100</div><div class="item">Вертолёты — 350</div>
+<div class="item">БПЛА — 2 500</div><div class="item">Самолёты ДРЛО — 20</div>
+<div class="item">Самолёты-заправщики — 25</div>
+</div>
+
+<h3 class="category">⚓ Военно-морские силы</h3>
+<div class="list">
+<div class="item">Авианосцы — 2</div><div class="item">Фрегаты — 24</div>
+<div class="item">Корветы — 30</div><div class="item">Подводные лодки — 12</div>
+<div class="item">Десантные корабли — 10</div><div class="item">Патрульные корабли — 50</div>
+<div class="item">Минные корабли — 12</div>
+</div>
+
+<h3 class="category">🛡️ ППО / ПРО</h3>
+<div class="list">
+<div class="item">Дальняя ПВО — 25 комплексов</div><div class="item">Средняя ПВО — 70 комплексов</div>
+<div class="item">Ближняя ПВО — 150 комплексов</div><div class="item">РЛС — 250</div>
+<div class="item">Система раннього попередження — 1 национальная сеть</div>
+</div>
+
+<h3 class="category">🚀 Ракетные силы</h3>
+<div class="list">
+<div class="item">Баллистические ракеты — 120</div><div class="item">Баллистические ракеты средней дальности — 80</div>
+<div class="item">Тактические баллистические ракеты — 200</div><div class="item">Крылатые ракеты — 499</div>
+</div>
+
+<h3 class="category">🛰️ Стратегические возможности</h3>
+<div class="list">
+<div class="item">Военные спутники — 18</div><div class="item">Спутниковая разведка — есть</div>
+<div class="item">Национальная система раннего предупреждения</div><div class="item">Центры стратегического командования</div>
+</div>
+</section>
+
+<section id="map">
+<h2>Территория</h2>
+<p class="lead">Карта Авитрии и её расположение в Европе.</p>
+<img class="map" src="map.jpg" alt="Карта Авитрії">
+</section>
+
+
+</body>
+</html>
